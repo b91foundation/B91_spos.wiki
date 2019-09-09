@@ -1,3 +1,6 @@
+# 如何使用B91 web钱包客户端
+[[How to use B91 web Wallet (English)]]
+
 使用Web钱包: [https://xwallet.b91.com](https://xwallet.b91.com)
 
 ## 1.简介
