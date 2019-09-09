@@ -186,7 +186,7 @@ vsys {
 * 为安全起见，**api-key-hash**这项应该设置成您自己的哈希值。您可以通过这个命令算出您的api密钥的哈希值：
 
 	```
-	curl -X POST -d '<输入任意字符作为您的api密钥>' 'http://114.116.146.7:8922/utils/hash/secure'
+	curl -X POST -d '<输入任意字符作为您的api密钥>' 'http://47.56.23.247:8922/utils/hash/secure'
 	```
 
 * 最后，我们命名并保存配置文件，例如命名为"b91-mainnet.conf"。
